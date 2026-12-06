@@ -1,0 +1,360 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.dashboard-layout {
+    display: flex;
+    min-height: 100vh;
+    background: #F1F5F9;
+}
+
+.sidebar {
+    width: 250px;
+    min-height: 100vh;
+    background: #164E63;
+    color: white;
+    padding: 25px 18px;
+    flex-shrink: 0;
+}
+
+.brand {
+    font-size: 21px;
+    font-weight: bold;
+    margin-bottom: 35px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.sidebar-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.sidebar-menu a {
+    color: #E2E8F0;
+    text-decoration: none;
+    padding: 13px 15px;
+    border-radius: 9px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    transition: .2s;
+}
+
+.sidebar-menu a:hover,
+.sidebar-menu a.active {
+    background: #0F766E;
+    color: white;
+}
+
+.main-content {
+    flex: 1;
+    padding: 30px;
+    min-width: 0;
+}
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.topbar h2 {
+    color: #164E63;
+    margin: 0;
+}
+
+.user-info {
+    color: #64748B;
+    font-weight: 600;
+}
+
+.content-card {
+    background: white;
+    padding: 25px;
+    border-radius: 14px;
+    box-shadow: 0 3px 12px rgba(15, 23, 42, .06);
+    margin-bottom: 22px;
+}
+
+.content-card h3 {
+    color: #164E63;
+    margin-top: 0;
+}
+
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 650px;
+}
+
+th, td {
+    padding: 14px;
+    text-align: left;
+    border-bottom: 1px solid #E2E8F0;
+}
+
+th {
+    background: #F1F5F9;
+    color: #164E63;
+}
+
+td {
+    color: #334155;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: #334155;
+    font-weight: 600;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #CBD5E1;
+    border-radius: 8px;
+    font: inherit;
+    outline: none;
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+    border-color: #0F766E;
+}
+
+.form-group textarea {
+    min-height: 110px;
+    resize: vertical;
+}
+
+.btn {
+    display: inline-block;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 8px;
+    background: #0F766E;
+    color: white;
+    text-decoration: none;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.btn:hover {
+    background: #115E59;
+}
+
+.btn-secondary {
+    background: #64748B;
+}
+
+.btn-secondary:hover {
+    background: #475569;
+}
+
+.btn-danger {
+    background: #DC2626;
+}
+
+.btn-danger:hover {
+    background: #B91C1C;
+}
+
+.alert {
+    padding: 13px 16px;
+    border-radius: 8px;
+    margin-bottom: 18px;
+    background: #CCFBF1;
+    color: #115E59;
+}
+
+.alert-error {
+    background: #FEE2E2;
+    color: #991B1B;
+}
+
+.action-buttons {
+    display: flex;
+    gap: 7px;
+    flex-wrap: wrap;
+}
+
+@media (max-width: 800px) {
+    .dashboard-layout {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        min-height: auto;
+    }
+
+    .sidebar-menu {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .main-content {
+        padding: 18px;
+    }
+
+    .topbar {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
+
+
+/* PENGATURAN BODY */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #F1F5F9;
+    color: #1E293B;
+    min-height: 100vh;
+}
+
+/* CONTAINER UTAMA DENGAN BACKGROUND FOTO */
+.container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+
+    background:
+        linear-gradient(
+            rgba(241, 245, 249, 0.78),
+            rgba(241, 245, 249, 0.78)
+        ),
+        url('../assets/poliban.jpg');
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+/* KARTU SELAMAT DATANG */
+.welcome-box {
+    width: 100%;
+    max-width: 680px;
+    background-color: #FFFFFF;
+    padding: 55px 45px;
+    border-radius: 20px;
+    text-align: center;
+    border-top: 6px solid #0F766E;
+    box-shadow: 0 12px 35px rgba(22, 78, 99, 0.10);
+}
+
+/* JUDUL */
+.welcome-box h1 {
+    font-size: 32px;
+    font-weight: 700;
+    color: #164E63;
+    margin-bottom: 18px;
+    letter-spacing: -0.5px;
+}
+
+/* DESKRIPSI */
+.welcome-box p {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #64748B;
+    margin-bottom: 35px;
+}
+
+/* AREA TOMBOL LOGIN */
+.login-options {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 18px;
+    flex-wrap: wrap;
+}
+
+/* STYLE DASAR TOMBOL */
+.btn {
+    display: inline-block;
+    min-width: 190px;
+    padding: 15px 25px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+/* TOMBOL LOGIN DOSEN */
+.btn-dosen {
+    background-color: #164E63;
+    color: #FFFFFF;
+    border: 2px solid #164E63;
+}
+
+.btn-dosen:hover {
+    background-color: #0F766E;
+    border-color: #0F766E;
+    box-shadow: 0 7px 18px rgba(15, 118, 110, 0.20);
+}
+
+/* TOMBOL LOGIN MAHASISWA */
+.btn-mahasiswa {
+    background-color: #0F766E;
+    color: #FFFFFF;
+    border: 2px solid #0F766E;
+}
+
+.btn-mahasiswa:hover {
+    background-color: #115E59;
+    border-color: #115E59;
+    box-shadow: 0 7px 18px rgba(15, 118, 110, 0.20);
+}
+
+/* EFEK SAAT TOMBOL DIKLIK */
+.btn:active {
+    transform: scale(0.97);
+}
+
+/* RESPONSIVE UNTUK HP DAN TABLET */
+@media (max-width: 600px) {
+    .welcome-box {
+        padding: 40px 22px;
+        border-radius: 16px;
+    }
+
+    .welcome-box h1 {
+        font-size: 25px;
+    }
+
+    .welcome-box p {
+        font-size: 14px;
+    }
+
+    .login-options {
+        flex-direction: column;
+        gap: 14px;
+    }
+
+    .btn {
+        width: 100%;
+    }
+}
