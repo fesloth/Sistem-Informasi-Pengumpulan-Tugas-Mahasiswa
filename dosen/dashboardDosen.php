@@ -374,7 +374,6 @@ $daftarTugas = $queryTerbaru->fetchAll(PDO::FETCH_ASSOC);
             <div class="brand">
                 <i class="fa-solid fa-graduation-cap"></i>
                 <h2>Pengumpulan Tugas</h2>
-                <p class="subtitle">Panel Dosen</p>
             </div>
 
             <nav class="sidebar-menu">
