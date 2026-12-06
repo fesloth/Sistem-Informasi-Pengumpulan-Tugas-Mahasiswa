@@ -21,7 +21,7 @@ if (isset($_SESSION['NIM'])) {
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Aplikasi Pengumpulan Tugas</title>
+    <title>Website Pengumpulan Tugas</title>
 
     <link rel="stylesheet" href="style/style.css">
 </head>
@@ -30,10 +30,10 @@ if (isset($_SESSION['NIM'])) {
     <div class="container">
         <div class="welcome-box">
 
-            <h1>Aplikasi Pengumpulan Tugas</h1>
+            <h1>Website Pengumpulan Tugas</h1>
 
             <p>
-                Selamat datang di aplikasi pengumpulan tugas mahasiswa.
+                Selamat datang di website pengumpulan tugas mahasiswa.
                 Silakan pilih jenis akun untuk melanjutkan.
             </p>
 
