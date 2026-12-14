@@ -29,14 +29,13 @@ $queryPengumpulan = $pdo->prepare(
 $queryPengumpulan->execute(['id_dosen' => $id_dosen]);
 $totalPengumpulan = $queryPengumpulan->fetchColumn();
 
-// Menghitung jumlah pengumpulan yang sudah dinilai
+ // Menghitung jumlah pengumpulan yang sudah dinilai
 $queryNilai = $pdo->prepare(
     "SELECT COUNT(*)
-     FROM nilai n
-     JOIN pengumpulan_tugas pt
-        ON n.id_pengumpulan = pt.id_pengumpulan
+     FROM pengumpulan_tugas pt
      JOIN tugas t ON pt.id_tugas = t.id_tugas
-     WHERE t.id_dosen = :id_dosen"
+     WHERE t.id_dosen = :id_dosen
+     AND pt.nilai IS NOT NULL"
 );
 $queryNilai->execute(['id_dosen' => $id_dosen]);
 $totalDinilai = $queryNilai->fetchColumn();

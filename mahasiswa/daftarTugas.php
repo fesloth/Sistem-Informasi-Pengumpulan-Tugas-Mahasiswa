@@ -1,4 +1,3 @@
-
 <?php
 session_start();
 require_once __DIR__ . '/../config/koneksi.php';
@@ -20,13 +19,11 @@ $query = $pdo->prepare("
         d.nama_dosen,
         p.id_pengumpulan,
         p.tanggal_dikumpul,
-        n.nilai
+        p.nilai
     FROM tugas t
     JOIN dosen d ON t.id_dosen = d.id_dosen
     LEFT JOIN pengumpulan_tugas p
         ON t.id_tugas = p.id_tugas AND p.NIM = ?
-    LEFT JOIN nilai n
-        ON p.id_pengumpulan = n.id_pengumpulan
     ORDER BY t.deadline ASC
 ");
 $query->execute([$nim]);

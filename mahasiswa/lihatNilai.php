@@ -17,12 +17,11 @@ $query = $pdo->prepare("
         p.tanggal_dikumpul,
         t.judul_tugas,
         d.nama_dosen,
-        n.nilai,
-        n.feedback
+        p.nilai,
+        p.feedback
     FROM pengumpulan_tugas p
     JOIN tugas t ON p.id_tugas = t.id_tugas
     JOIN dosen d ON t.id_dosen = d.id_dosen
-    LEFT JOIN nilai n ON p.id_pengumpulan = n.id_pengumpulan
     WHERE p.NIM = ?
     ORDER BY p.tanggal_dikumpul DESC
 ");
