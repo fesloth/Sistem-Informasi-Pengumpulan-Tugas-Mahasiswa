@@ -38,39 +38,6 @@ $tugas = $query->fetchAll(PDO::FETCH_ASSOC);
     <title>Daftar Tugas</title>
     <link rel="stylesheet" href="../style/style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-    <style>
-        body { margin: 0; font-family: Arial, sans-serif; background: #F1F5F9; }
-        .dashboard-layout { display: flex; min-height: 100vh; }
-        .sidebar { width: 250px; min-height: 100vh; background: #164E63; color: white; padding: 25px 18px; flex-shrink: 0; }
-        .brand { font-size: 21px; font-weight: bold; margin-bottom: 35px; display: flex; gap: 10px; }
-        .sidebar-menu { display: flex; flex-direction: column; gap: 8px; }
-        .sidebar-menu a { color: #E2E8F0; text-decoration: none; padding: 13px 15px; border-radius: 9px; display: flex; gap: 12px; }
-        .sidebar-menu a:hover, .sidebar-menu a.active { background: #0F766E; color: white; }
-        .main-content { flex: 1; min-width: 0; padding: 30px; }
-        .topbar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 25px; gap: 15px; }
-        .topbar h2 { color: #164E63; margin: 0; }
-        .user-info { color: #64748B; font-weight: 600; }
-        .content-card { background: white; padding: 25px; border-radius: 14px; box-shadow: 0 3px 12px #0f172a0f; }
-        .content-card h3 { color: #164E63; margin-top: 0; }
-        .table-wrapper { overflow-x: auto; }
-        table { width: 100%; border-collapse: collapse; min-width: 750px; }
-        th, td { padding: 14px; text-align: left; border-bottom: 1px solid #E2E8F0; }
-        th { background: #F1F5F9; color: #164E63; }
-        td { color: #334155; }
-        .btn { display: inline-block; padding: 9px 13px; border-radius: 8px; background: #0F766E; color: white; text-decoration: none; font-size: 13px; border: none; cursor: pointer; }
-        .btn:hover { background: #115E59; }
-        .status { display: inline-block; padding: 6px 10px; border-radius: 20px; font-size: 12px; font-weight: bold; }
-        .status-selesai { background: #CCFBF1; color: #115E59; }
-        .status-belum { background: #FEF3C7; color: #92400E; }
-        .status-terlambat { background: #FEE2E2; color: #991B1B; }
-        @media(max-width:800px) {
-            .dashboard-layout { flex-direction: column; }
-            .sidebar { width: auto; min-height: auto; }
-            .sidebar-menu { flex-direction: row; flex-wrap: wrap; }
-            .main-content { padding: 18px; }
-            .topbar { align-items: flex-start; flex-direction: column; }
-        }
-    </style>
 </head>
 <body>
 
@@ -80,9 +47,8 @@ $tugas = $query->fetchAll(PDO::FETCH_ASSOC);
         <nav class="sidebar-menu">
             <a href="dashboardMahasiswa.php"><i class="fa-solid fa-house"></i> Dashboard</a>
             <a href="daftarTugas.php" class="active"><i class="fa-solid fa-book-open"></i> Daftar Tugas</a>
-            <a href="kumpulkanTugas.php"><i class="fa-solid fa-file-arrow-up"></i> Kumpulkan Tugas</a>
             <a href="lihatNilai.php"><i class="fa-solid fa-star"></i> Lihat Nilai</a>
-            <a href="../logout.php"><i class="fa-solid fa-right-from-bracket"></i> Logout</a>
+            <a href="../logout.php" class="logout"><i class="fa-solid fa-right-from-bracket"></i> Logout</a>
         </nav>
     </aside>
 
